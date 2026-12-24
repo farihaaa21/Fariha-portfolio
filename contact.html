@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Fariha Jannat Surovy — Send a message, collaboration inquiry, or feedback.">
+  <title>Contact | Fariha Jannat Surovy</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="ambient-bg" aria-hidden="true">
+    <span class="orb orb-peach"></span>
+    <span class="orb orb-gold"></span>
+    <span class="orb orb-sage"></span>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand-logo" aria-label="Fariha Jannat Surovy Home">
+        <span class="brand-monogram">F</span>
+        <span class="brand-text">Fariha<span class="brand-dot">.</span></span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" id="siteNav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="projects.html" class="nav-link">Projects</a></li>
+          <li><a href="contact.html" class="nav-link active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="contact-signature-section">
+      <div class="contact-decor-shape shape-circle-peach" aria-hidden="true"></div>
+      <div class="contact-decor-shape shape-ring-gold" aria-hidden="true"></div>
+      <div class="contact-decor-shape shape-pill-sage" aria-hidden="true"></div>
+
+      <div class="container contact-split-grid">
+        <div class="contact-editorial reveal-up">
+          <p class="eyebrow-tag">GET IN TOUCH</p>
+          <h1 class="editorial-contact-heading">
+            Let’s Create Something <span class="text-accent">Meaningful</span> Together.
+          </h1>
+          <p class="contact-lead">
+            Whether you have a project idea, a university coursework discussion, or feedback on
+            my portfolio and writing, I would love to hear from you.
+          </p>
+
+          <div class="contact-direct-cards">
+            <div class="glass-card mini-contact-card">
+              <span class="meta-label">DIRECT EMAIL</span>
+              <a href="mailto:surovyfariha@gmail.com" class="contact-direct-link">
+                surovyfariha@gmail.com
+              </a>
+            </div>
+
+            <div class="glass-card mini-contact-card">
+              <span class="meta-label">GITHUB PROFILE</span>
+              <a href="https://github.com/farihaaa21" target="_blank" rel="noopener noreferrer" class="contact-direct-link">
+                github.com/farihaaa21
+              </a>
+            </div>
+
+            <div class="glass-card mini-contact-card">
+              <span class="meta-label">CAMPUS</span>
+              <span class="contact-direct-text">
+                Dept. of CSE, Leading University
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-card contact-form-card reveal-scale">
+          <div class="form-card-header">
+            <h2>Send a Message</h2>
+            <p>Fill out the details below and choose your preferred action.</p>
+          </div>
+
+          <form id="portfolioContactForm" class="styled-form" action="#" method="post">
+            <div class="form-group">
+              <label for="fullName" class="form-label">Full Name <span class="req">*</span></label>
+              <input
+                type="text"
+                id="fullName"
+                name="fullName"
+                class="form-control"
+                placeholder="Enter your full name"
+                required
+              >
+            </div>
+
+            <div class="form-group">
+              <label for="emailAddress" class="form-label">Email Address <span class="req">*</span></label>
+              <input
+                type="email"
+                id="emailAddress"
+                name="emailAddress"
+                class="form-control"
+                placeholder="you@example.com"
+                required
+              >
+            </div>
+
+            <div class="form-group">
+              <label for="departmentSelect" class="form-label">Department or Course</label>
+              <select id="departmentSelect" name="department" class="form-control">
+                <option value="" disabled selected>Select your department or course...</option>
+                <option value="CSE">Computer Science & Engineering (CSE)</option>
+                <option value="EEE">Electrical & Electronic Engineering (EEE)</option>
+                <option value="Web-Engineering">Web Engineering (CSE-4116)</option>
+                <option value="Compiler-Design">Compiler Design (CSE-4114)</option>
+                <option value="Operating-Systems">Operating Systems (CSE-4211)</option>
+                <option value="Other">Other Department / Visitor</option>
+              </select>
+            </div>
+
+            <fieldset class="form-fieldset">
+              <legend class="form-label">Select Interests</legend>
+              <div class="choice-pill-group">
+                <label class="choice-pill">
+                  <input type="checkbox" name="interests" value="Web Design">
+                  <span>Web Design</span>
+                </label>
+                <label class="choice-pill">
+                  <input type="checkbox" name="interests" value="Programming">
+                  <span>Programming</span>
+                </label>
+                <label class="choice-pill">
+                  <input type="checkbox" name="interests" value="Database">
+                  <span>Database</span>
+                </label>
+                <label class="choice-pill">
+                  <input type="checkbox" name="interests" value="Machine Learning">
+                  <span>Machine Learning</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <fieldset class="form-fieldset">
+              <legend class="form-label">Preferred Contact Method</legend>
+              <div class="choice-pill-group">
+                <label class="choice-pill radio">
+                  <input type="radio" name="contactMethod" value="Email" checked>
+                  <span>Email</span>
+                </label>
+                <label class="choice-pill radio">
+                  <input type="radio" name="contactMethod" value="GitHub">
+                  <span>GitHub</span>
+                </label>
+                <label class="choice-pill radio">
+                  <input type="radio" name="contactMethod" value="In-Person Campus">
+                  <span>Campus Meet</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <div class="form-group">
+              <label for="messageBox" class="form-label">Message or Feedback <span class="req">*</span></label>
+              <textarea
+                id="messageBox"
+                name="message"
+                rows="4"
+                class="form-control"
+                placeholder="Write your message, feedback, or collaboration idea here..."
+                required
+              ></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">
+                <span>Submit Message</span>
+              </button>
+              <button type="reset" class="btn btn-secondary">
+                <span>Reset Form</span>
+              </button>
+              <button type="button" id="alertBtn" class="btn btn-glass-gold">
+                <span>Alert Greeting</span>
+              </button>
+            </div>
+
+            <div id="formFeedback" class="form-feedback" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand-logo footer-logo">
+          <span class="brand-monogram">F</span>
+          <span class="brand-text">Fariha Jannat Surovy</span>
+        </a>
+        <p class="footer-note">
+          Department of Computer Science & Engineering, Leading University.
+          Crafted with semantic HTML5 & custom CSS.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Me</a></li>
+          <li><a href="projects.html">Projects / Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h4>Connect</h4>
+        <ul>
+          <li><a href="mailto:surovyfariha@gmail.com">surovyfariha@gmail.com</a></li>
+          <li><a href="https://github.com/farihaaa21" target="_blank" rel="noopener noreferrer">GitHub (@farihaaa21)</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© 2026 Fariha Jannat Surovy. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const navToggle = document.getElementById('navToggle');
+    const siteNav = document.getElementById('siteNav');
+    if (navToggle && siteNav) {
+      navToggle.addEventListener('click', () => {
+        const expanded = navToggle.getAttribute('aria-expanded') === 'true';
+        navToggle.setAttribute('aria-expanded', String(!expanded));
+        siteNav.classList.toggle('open');
+      });
+    }
+
+    const revealElements = document.querySelectorAll('.reveal-up, .reveal-scale');
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+        }
+      });
+    }, { threshold: 0.12 });
+
+    revealElements.forEach((el) => revealObserver.observe(el));
+
+    const alertBtn = document.getElementById('alertBtn');
+    if (alertBtn) {
+      alertBtn.addEventListener('click', () => {
+        const typedName = document.getElementById('fullName').value.trim();
+        const visitor = typedName ? typedName : 'Visitor';
+        alert(`Hello ${visitor}! Thank you for visiting Fariha Jannat Surovy's Personal Portfolio.`);
+      });
+    }
+
+    const contactForm = document.getElementById('portfolioContactForm');
+    const formFeedback = document.getElementById('formFeedback');
+    if (contactForm && formFeedback) {
+      contactForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const nameVal = document.getElementById('fullName').value.trim();
+        formFeedback.textContent = `Thank you, ${nameVal}! Your message details have been validated and recorded in this demo preview.`;
+        formFeedback.classList.add('visible');
+      });
+
+      contactForm.addEventListener('reset', () => {
+        formFeedback.textContent = '';
+        formFeedback.classList.remove('visible');
+      });
+    }
+  </script>
+</body>
+</html>
